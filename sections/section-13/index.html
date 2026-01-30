@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Section 13 - Days in Month</title>
+    <link rel="stylesheet" href="../../css/bootstrap.min.css">
+</head>
+
+<body>
+    <!-- Section 13: Print the number of days in the month that is inserted -->
+    <div class="justify-content-center align-items-center p-5 vh-100">
+        <div class="row g-5">
+            <div class="col-sm-6 d-flex flex-column">
+                <div class="two-inputs d-flex justify-content-evenly">
+                    <input type="text" class=" p-2 d-inline-block mb-4 text-center w-100" id="month"
+                        placeholder="Enter the Month">
+                </div>
+                <button class="py-2 px-5 btn btn-primary fs-5" type="button" onclick="calcDays()">
+                    Send
+                </button>
+            </div>
+            <div class="col-sm-6">
+                <div class="show-number p-2 bg-primary h-100 d-flex justify-content-center align-items-center text-white fs-3 rounded-2"
+                    id="textHolder">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../../js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+</body>
+
+</html>
